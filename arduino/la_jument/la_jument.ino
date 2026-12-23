@@ -22,7 +22,7 @@ void setup()
 void loop()
 {
 	if (isNight(a0, a1, a2, b0, b1, b2)) {
-    Serial.println("Night");
+    // Serial.println("Night");
 		for (int i = 0; i < 3; i++) {
 			digitalWrite(pin, HIGH);
 			delay(fl);

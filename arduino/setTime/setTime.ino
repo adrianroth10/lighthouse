@@ -53,8 +53,6 @@ void setup()
 	parseCurrentTime(&second, &minute, &hour,
 			&day, &month, &year);
 	setTime(second, minute, hour, day, month, year);
-  //setTime(0, 16, 17, 15, 1, 0);
-
 }
 
 void displayTime()
